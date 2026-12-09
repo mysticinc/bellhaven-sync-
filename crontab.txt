@@ -1,0 +1,2 @@
+# Local alternative to GitHub Actions: run daily at 6:00 AM, log output.
+0 6 * * * cd $HOME/bellhaven-sync && /usr/bin/python3 run_pipeline.py >> data/pipeline.log 2>&1
